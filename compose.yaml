@@ -1,0 +1,9 @@
+services:
+  mojo:
+    build: .
+    image: oboro-engine-dev
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    stdin_open: true
+    tty: true

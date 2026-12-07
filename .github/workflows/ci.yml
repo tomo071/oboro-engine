@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Mojo
+        run: pip install mojo==1.2.0
+      - name: Run tests
+        run: |
+          for f in tests/test_*.mojo; do
+            echo "== $f"
+            mojo run -I src "$f"
+          done
+      - name: Run examples
+        run: |
+          for f in examples/*.mojo; do
+            echo "== $f"
+            mojo run -I src "$f"
+          done
