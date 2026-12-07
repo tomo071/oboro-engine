@@ -115,11 +115,15 @@ I don't have all the answers. That's exactly why I want to build this with you.
 - Game developers, AI engineers, Mojo fans — all welcome.
 - Ideas, questions, and "this is wrong" are all great contributions.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+**🙏 Game developers and developers — please write [issues](https://github.com/tomo071/oboro-engine/issues/new/choose)!**
+I'm an amateur at game development, so your know-how means a lot.
+Even a one-line tip like "real games usually do it this way" is a big help.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for our small requests.
 
-**About language:** I'm Japanese and I use AI translation.
-If my English sounds a little strange, that's why 😅
-Please feel free to write in simple English or Japanese.
+**🌐 About translation:** I'm Japanese. The English here is translated from Japanese with AI,
+so some parts may not say exactly what I meant. The Japanese text below is the original.
+If something sounds strange, please let me know 😅
+Feel free to write in simple English or Japanese.
 
 ### License
 
@@ -235,7 +239,13 @@ docker compose run --rm mojo mojo run -I src tests/test_vec3.mojo
 - ゲーム開発者、AI エンジニア、Mojo 好きの方、誰でも歓迎します。
 - アイデア、質問、「ここ間違ってるよ」の指摘も、立派なコントリビューションです。
 
-参加方法は [CONTRIBUTING.md](CONTRIBUTING.md) を見てください。
+**🙏 ゲーム開発者・開発者のみなさん、ぜひ [Issue](https://github.com/tomo071/oboro-engine/issues/new/choose) を書いてください！**
+私はゲーム開発の素人なので、みなさんの知恵がとても力になります。
+「実際のゲームではこう作るよ」という一言だけでも、大きな助けです。
+ちょっとしたお願いは [CONTRIBUTING.md](CONTRIBUTING.md) にまとめています。
+
+**🌐 翻訳について：** このリポジトリの英語は、日本語の原文を AI で翻訳したものです。
+意図どおりに訳せていない部分があるかもしれません。日本語が原文です。
 Issue や PR は、英語でも日本語でも OK です。
 
 ### ライセンス

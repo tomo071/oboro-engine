@@ -5,6 +5,59 @@ Thank you for being here! 来てくれてありがとう！
 English and Japanese are both welcome in issues and pull requests.
 Issue や PR は、英語でも日本語でも OK です。
 
+## 🌐 About translation / 翻訳について
+
+The maintainer is Japanese. **The English in this repository is translated from Japanese with AI.**
+Some parts may not say exactly what I meant. The Japanese text is the original.
+If something is unclear or sounds strange, please tell me — I'll be happy to fix it.
+My replies in English may also be AI-translated, so please be patient with me 🙏
+
+メンテナは日本人です。**このリポジトリの英語は、日本語の原文を AI で翻訳したものです。**
+意図どおりに訳せていない部分があるかもしれません。日本語の文章が原文です。
+わかりにくい所や不自然な所があれば、遠慮なく教えてください。喜んで直します。
+
+## 🙏 Please write issues! / Issue を書いてください！
+
+**Your issues are the most valuable help for this project.**
+I'm an amateur at game development, so I especially want to hear from **game developers** and **other developers**.
+
+**Issue は、このプロジェクトにとって一番ありがたい協力です。**
+私はゲーム開発の素人なので、特に **ゲーム開発者** や **開発者** のみなさんの声を聞かせてほしいです。
+
+### Especially welcome / 特に大歓迎な Issue
+
+- 🎮 **Game dev know-how** — "In real games, this is usually done like this." "This design will hurt performance."
+  **ゲーム開発の知恵** — 「実際のゲームではこう作ることが多いよ」「この設計だと重くなるよ」
+- 💡 **Ideas for fun AI games** — "I want to make this. What would Oboro need?"
+  **AI ゲームのアイデア** — 「こんなゲームを作りたい。Oboro に何が必要？」
+- 🐛 **Bugs** — anything that doesn't work as written.
+  **バグ** — 書いてある通りに動かないもの全部
+- ❓ **Questions and "I didn't understand this"** — this shows us where the docs are unclear.
+  **質問や「ここがわからなかった」** — ドキュメントのわかりにくい所が見つかります
+
+Short comments are totally fine. A one-line tip from experience can save us weeks!
+短いコメントでも大丈夫です。経験からの一言が、何週間分もの回り道を防いでくれます！
+
+### Our small requests / ちょっとしたお願い
+
+1. **Pick a template.** When you open a new issue, choose the one that fits. If none fits, a blank issue is fine.
+   **テンプレートを選んでください。** 合うものがなければ、白紙の Issue で大丈夫です。
+2. **One topic per issue.** It makes discussion easier.
+   **1つの Issue に1つの話題。** 議論しやすくなります。
+3. **Search first.** Maybe someone already wrote about it. If so, a comment or 👍 is great.
+   **先に検索を。** 同じ話題があれば、コメントや 👍 をもらえると嬉しいです。
+4. **For bugs, tell us how to reproduce it.** Steps, what you expected, and your environment (OS / Mojo version).
+   **バグは再現方法を。** 手順、期待した動き、環境（OS／Mojo のバージョン）を書いてください。
+5. **For ideas, start with the experience.** "What fun moment do you want the player to have?" comes first. Technology comes second.
+   **アイデアは「体験」から。** 「プレイヤーにどんな楽しい瞬間を届けたいか」を先に、技術はその次で OK です。
+6. **Use simple words.** Simple English or Japanese helps AI translation work well.
+   **シンプルな言葉で。** 簡単な英語や日本語だと、AI 翻訳がうまく働きます。
+7. **Be kind.** Everyone here is learning, including the maintainer.
+   **優しく。** メンテナも含めて、みんな学んでいる途中です。
+
+For casual chat, use [Discussions](https://github.com/tomo071/oboro-engine/discussions).
+雑談は [Discussions](https://github.com/tomo071/oboro-engine/discussions) へどうぞ。
+
 ## Ways to help / 参加のしかた
 
 You don't have to write code to help. コードを書かなくても参加できます。

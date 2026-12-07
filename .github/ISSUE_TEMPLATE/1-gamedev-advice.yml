@@ -1,0 +1,28 @@
+name: "🎮 Game dev know-how / ゲーム開発の知恵"
+description: "Share how real games do it. Short tips are welcome! / 実際のゲームでの作り方を教えてください。短くても大歓迎！"
+labels: ["gamedev-advice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! The maintainer is an amateur at game development, so your experience helps a lot.
+        ありがとうございます！メンテナはゲーム開発の素人なので、あなたの経験がとても助かります。
+  - type: textarea
+    id: topic
+    attributes:
+      label: "What is it about? / 何についての話ですか？"
+      description: "e.g. game loop, memory design, performance, NPC AI / 例：ゲームループ、記憶の設計、パフォーマンス、NPC の AI"
+    validations:
+      required: true
+  - type: textarea
+    id: advice
+    attributes:
+      label: "Your advice / アドバイス"
+      description: "How is it done in real games? What should we watch out for? / 実際のゲームではどう作る？何に気をつけるべき？"
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: "References (optional) / 参考資料（任意）"
+      description: "Articles, talks, games, code / 記事、講演、ゲーム、コードなど"
