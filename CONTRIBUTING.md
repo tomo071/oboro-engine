@@ -24,6 +24,7 @@ You don't have to write code to help. コードを書かなくても参加でき
 
 ## Development / 開発の流れ
 
+0. Set up your environment: [docs/setup.md](docs/setup.md) / 環境構築：[docs/setup.ja.md](docs/setup.ja.md)
 1. Fork this repository and create a branch. / リポジトリを Fork してブランチを作る
 2. Make your change. Add a test in `tests/` if you can. / 変更して、できれば `tests/` にテストを追加
 3. Run the tests: / テストを実行

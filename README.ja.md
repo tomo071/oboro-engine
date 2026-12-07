@@ -59,7 +59,10 @@ Raylib、Box2D、llama.cpp などの優れた既存ライブラリとつなぎ�
 
 ## 動かしてみる
 
-Docker（または Mojo をインストールした Linux / macOS）が必要です。
+Mojo は Linux で動くので、Docker を使います。Windows の場合は WSL2 ＋ Docker Desktop です。
+👉 **手順はこちら：[docs/setup.ja.md](docs/setup.ja.md)**
+
+セットアップ後：
 
 ```bash
 docker compose run --rm mojo mojo run -I src examples/hello_vec3.mojo

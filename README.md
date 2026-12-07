@@ -57,7 +57,10 @@ We will connect great existing libraries (Raylib, Box2D, llama.cpp, ...) and foc
 
 ## Try it
 
-You need Docker (or Linux / macOS with Mojo installed).
+Mojo runs on Linux, so we use Docker. On Windows, use WSL2 + Docker Desktop.
+👉 **Step-by-step guide: [docs/setup.md](docs/setup.md)**
+
+After setup:
 
 ```bash
 docker compose run --rm mojo mojo run -I src examples/hello_vec3.mojo
