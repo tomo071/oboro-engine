@@ -43,7 +43,7 @@ If you see a version number, you're good.
 If you put it under `/mnt/c/...` (a Windows folder), it will be very slow.
 
 ```bash
-git clone https://github.com/<owner>/oboro-engine.git
+git clone https://github.com/tomo071/oboro-engine.git
 ```
 
 ```bash

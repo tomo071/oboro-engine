@@ -43,7 +43,7 @@ docker compose version
 `/mnt/c/...`（Windows 側のフォルダ）に置くと、動作がとても遅くなります。
 
 ```bash
-git clone https://github.com/<owner>/oboro-engine.git
+git clone https://github.com/tomo071/oboro-engine.git
 ```
 
 ```bash
