@@ -1,0 +1,30 @@
+name: "🐛 Bug report / バグ報告"
+description: "Something doesn't work as written / 書いてある通りに動かない"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? / 何が起きましたか？"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How to reproduce / 再現手順"
+      placeholder: |
+        1. docker compose run --rm mojo mojo run -I src ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect? / 期待した動き"
+  - type: textarea
+    id: env
+    attributes:
+      label: "Environment / 環境"
+      description: "OS (Windows+WSL2 / Linux / macOS), Docker or not, Mojo version / OS、Docker の有無、Mojo のバージョン"
+    validations:
+      required: true

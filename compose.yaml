@@ -1,0 +1,52 @@
+services:
+  mojo:
+    build:
+      context: .
+      target: base
+    image: oboro-engine-dev
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+
+  # Optional: for the AI parts. Built only when you use it.
+  ai:
+    extends: mojo
+    build:
+      context: .
+      target: ai
+    image: oboro-engine-ai
+    profiles: [ai]
+    environment:
+      HF_HOME: /models
+    volumes:
+      # Downloaded AI models are kept here, so it happens only once.
+      - models:/models
+
+  # Optional: for drawing in a window. No GPU needed, the CPU does the drawing.
+  screen:
+    extends: mojo
+    build:
+      context: .
+      target: screen
+    image: oboro-engine-screen
+    profiles: [screen]
+    environment:
+      DISPLAY: ${DISPLAY:-:0}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+
+  # The same, drawn by the GPU. For Windows + WSL2 only.
+  screen-gpu:
+    extends: screen
+    environment:
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+      GALLIUM_DRIVER: d3d12
+    devices:
+      - /dev/dxg
+    volumes:
+      - /usr/lib/wsl:/usr/lib/wsl:ro
+
+volumes:
+  models:

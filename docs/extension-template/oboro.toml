@@ -1,0 +1,9 @@
+# Every Oboro extension needs this file. / Oboro の拡張には、このファイルが必要です。
+name = "oboro_hello"            # must start with oboro_ / oboro_ で始める
+version = "0.1.0"
+description = "NPCs greet you like an old friend, or a stranger / NPC が、顔なじみか初対面かで挨拶を変える"
+authors = ["Your Name"]
+license = "Apache-2.0"          # pick one, and add a LICENSE file / ライセンスを選び、LICENSE ファイルも置く
+homepage = "https://github.com/you/oboro_hello"
+mojo = "1.2"                    # the Mojo version you tested with / 動作確認した Mojo のバージョン
+needs = []                      # "ai" or "screen" if you use them / AI や画面を使うなら "ai"、"screen"

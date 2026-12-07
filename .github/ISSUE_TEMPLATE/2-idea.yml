@@ -1,0 +1,29 @@
+name: "💡 Idea for a fun AI game / AI ゲームのアイデア"
+description: "A game experience you want to make, or a feature Oboro should have / 作りたいゲーム体験や、Oboro に欲しい機能"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the experience — technology can come later!
+        まずは「体験」から。技術の話はあとで大丈夫です！
+  - type: textarea
+    id: experience
+    attributes:
+      label: "What fun moment do you want the player to have? / プレイヤーにどんな楽しい瞬間を届けたいですか？"
+      placeholder: "e.g. An innkeeper who gets jealous when you talk to other NPCs too much. / 例：他の NPC とばかり話すと、宿屋の主人がやきもちを焼く"
+    validations:
+      required: true
+  - type: textarea
+    id: needs
+    attributes:
+      label: "What would Oboro need? (optional) / Oboro に何が必要そう？（任意）"
+      description: "Any guess is fine: memory, vector search, LLM, physics... / 予想で OK：記憶、ベクトル検索、LLM、物理など"
+  - type: dropdown
+    id: help
+    attributes:
+      label: "Would you like to help build it? / 一緒に作ってみたいですか？"
+      options:
+        - "Just sharing the idea / アイデアの共有だけ"
+        - "I'd like to help / 手伝いたい"
+        - "I'd like to build it myself / 自分で作ってみたい"

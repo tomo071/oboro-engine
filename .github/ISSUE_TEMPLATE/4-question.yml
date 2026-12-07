@@ -1,0 +1,11 @@
+name: "❓ Question / 質問"
+description: "Anything you didn't understand. No question is too small! / わからなかったこと何でも。小さな質問も大歓迎！"
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question / 質問"
+      description: "Your question also shows us where the docs are unclear. Thank you! / 質問はドキュメントの改善にもつながります。ありがとう！"
+    validations:
+      required: true

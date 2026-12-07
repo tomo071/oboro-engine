@@ -1,0 +1,9 @@
+# Every Oboro extension has this file. See docs/extensions.md
+name = "oboro_ai"
+version = "0.1.0"
+description = "Turn text into vectors, in English and Japanese / 文章をベクトルにする（英語・日本語）"
+authors = ["Oboro Engine"]
+license = "Apache-2.0"
+homepage = "https://github.com/tomo071/oboro-engine"
+mojo = "1.2"
+needs = ["ai"]

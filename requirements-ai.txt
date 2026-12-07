@@ -1,0 +1,5 @@
+# Only needed for the AI parts (oboro_ai). / AI を使う部分だけに必要です。
+huggingface_hub==2.6.0
+numpy==2.5.5
+onnxruntime==1.32.0
+tokenizers==0.23.3

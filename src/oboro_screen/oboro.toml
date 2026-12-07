@@ -1,0 +1,9 @@
+# Every Oboro extension has this file. See docs/extensions.md
+name = "oboro_screen"
+version = "0.1.0"
+description = "A window, shapes, pictures, text and keys / ウィンドウ・図形・画像・文字・キー操作"
+authors = ["Oboro Engine"]
+license = "Apache-2.0"
+homepage = "https://github.com/tomo071/oboro-engine"
+mojo = "1.2"
+needs = ["screen"]

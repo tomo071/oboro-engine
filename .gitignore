@@ -1,0 +1,9 @@
+.mojo_cache/
+*.mojopkg
+build/
+.pixi/
+__pycache__/
+.venv/
+.DS_Store
+packages/
+my-extensions/
